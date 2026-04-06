@@ -1,0 +1,18 @@
+{
+    "books": [
+        {
+            "id": "1002",
+            "name": "GOAT"
+        },
+        {
+            "id": "1003",
+            "name": "45"
+        }
+    ],
+    "issued": [
+        {
+            "id": "1001",
+            "name": "BREAKING BAD"
+        }
+    ]
+}
